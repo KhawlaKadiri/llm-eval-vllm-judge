@@ -1,0 +1,55 @@
+{"id": 1, "question": "What is the capital of Australia?", "reference": "Canberra"}
+{"id": 2, "question": "Explain what a Python list comprehension is.", "reference": "A concise syntax to build a list from an iterable, optionally with a filter."}
+{"id": 3, "question": "What does HTTP status code 404 mean?", "reference": "Not Found: the server cannot find the requested resource."}
+{"id": 4, "question": "What is the difference between a process and a thread?", "reference": "A process has its own memory space; threads share the memory of their process."}
+{"id": 5, "question": "Who wrote the novel 1984?", "reference": "George Orwell"}
+{"id": 6, "question": "What is the time complexity of binary search?", "reference": "O(log n)"}
+{"id": 7, "question": "What is photosynthesis?", "reference": "The process by which plants convert light, water and CO2 into glucose and oxygen."}
+{"id": 8, "question": "What does SQL JOIN do?", "reference": "It combines rows from two or more tables based on a related column."}
+{"id": 9, "question": "What is the boiling point of water at sea level in Celsius?", "reference": "100"}
+{"id": 10, "question": "What is overfitting in machine learning?", "reference": "When a model fits training data too closely and generalizes poorly to new data."}
+{"id": 11, "question": "What is the difference between TCP and UDP?", "reference": "TCP is connection-oriented and reliable; UDP is connectionless and faster but unreliable."}
+{"id": 12, "question": "What does the Python keyword 'yield' do?", "reference": "It turns a function into a generator, returning values one at a time and pausing between them."}
+{"id": 13, "question": "Who painted the Mona Lisa?", "reference": "Leonardo da Vinci"}
+{"id": 14, "question": "What is the chemical symbol for gold?", "reference": "Au"}
+{"id": 15, "question": "What is a primary key in a database?", "reference": "A column or set of columns that uniquely identifies each row in a table."}
+{"id": 16, "question": "How many bits are in a byte?", "reference": "8"}
+{"id": 17, "question": "What is the difference between a stack and a queue?", "reference": "A stack is LIFO (last in, first out); a queue is FIFO (first in, first out)."}
+{"id": 18, "question": "What is the largest planet in the Solar System?", "reference": "Jupiter"}
+{"id": 19, "question": "What is Git used for?", "reference": "A distributed version control system to track changes in source code."}
+{"id": 20, "question": "What does the acronym API stand for?", "reference": "Application Programming Interface"}
+{"id": 21, "question": "What is gradient descent?", "reference": "An optimization algorithm that iteratively updates parameters in the direction that reduces the loss."}
+{"id": 22, "question": "In what year did World War II end?", "reference": "1945"}
+{"id": 23, "question": "What is the difference between '==' and 'is' in Python?", "reference": "'==' compares values; 'is' compares object identity."}
+{"id": 24, "question": "What is the speed of light in a vacuum, approximately?", "reference": "About 300,000 km/s (299,792 km/s)."}
+{"id": 25, "question": "What is a REST API?", "reference": "An API style using HTTP methods on resources identified by URLs, typically stateless."}
+{"id": 26, "question": "What is the square root of 144?", "reference": "12"}
+{"id": 27, "question": "What is the purpose of a hash table?", "reference": "To store key-value pairs with average O(1) lookup using a hash function."}
+{"id": 28, "question": "What causes the seasons on Earth?", "reference": "The tilt of Earth's rotational axis relative to its orbit around the Sun."}
+{"id": 29, "question": "What is the difference between supervised and unsupervised learning?", "reference": "Supervised learning uses labeled data; unsupervised learning finds patterns in unlabeled data."}
+{"id": 30, "question": "What does 'DRY' mean in software engineering?", "reference": "Don't Repeat Yourself: avoid duplicating logic or knowledge in the code."}
+{"id": 31, "question": "What is the capital of Morocco?", "reference": "Rabat"}
+{"id": 32, "question": "What is a Docker container?", "reference": "A lightweight, isolated runtime environment that packages an application with its dependencies."}
+{"id": 33, "question": "What is the derivative of x squared?", "reference": "2x"}
+{"id": 34, "question": "What is the difference between RAM and storage?", "reference": "RAM is fast, volatile working memory; storage is slower, persistent."}
+{"id": 35, "question": "What is a neural network activation function for?", "reference": "It adds non-linearity so the network can learn complex patterns."}
+{"id": 36, "question": "Which gas do plants absorb during photosynthesis?", "reference": "Carbon dioxide (CO2)"}
+{"id": 37, "question": "What is the difference between a list and a tuple in Python?", "reference": "Lists are mutable; tuples are immutable."}
+{"id": 38, "question": "What is the Pythagorean theorem?", "reference": "In a right triangle, a squared plus b squared equals c squared, where c is the hypotenuse."}
+{"id": 39, "question": "What does CPU stand for and what does it do?", "reference": "Central Processing Unit; it executes program instructions."}
+{"id": 40, "question": "Who is the author of the theory of general relativity?", "reference": "Albert Einstein"}
+{"id": 41, "question": "A bat and a ball cost $1.10 in total. The bat costs $1.00 more than the ball. How much does the ball cost?", "reference": "$0.05"}
+{"id": 42, "question": "If 5 machines take 5 minutes to make 5 widgets, how long would 100 machines take to make 100 widgets?", "reference": "5 minutes"}
+{"id": 43, "question": "A train leaves at 14:20 and the trip lasts 3 hours 50 minutes. At what time does it arrive?", "reference": "18:10"}
+{"id": 44, "question": "What is 17 multiplied by 24?", "reference": "408"}
+{"id": 45, "question": "Write a Python function that returns True if a string is a palindrome, ignoring case and spaces.", "reference": "def is_pal(s): s = s.replace(' ', '').lower(); return s == s[::-1]"}
+{"id": 46, "question": "What does this Python code print? x = [1, 2, 3]; y = x; y.append(4); print(x)", "reference": "[1, 2, 3, 4], because y and x reference the same list object."}
+{"id": 47, "question": "What does print(0.1 + 0.2 == 0.3) output in Python, and why?", "reference": "False, because of floating-point representation errors (0.1 + 0.2 is 0.30000000000000004)."}
+{"id": 48, "question": "Write a SQL query that returns the 3 highest salaries from a table employees(name, salary).", "reference": "SELECT name, salary FROM employees ORDER BY salary DESC LIMIT 3;"}
+{"id": 49, "question": "Sally has 3 brothers. Each brother has 2 sisters. How many sisters does Sally have?", "reference": "1 (each brother's 2 sisters are Sally and one other girl)."}
+{"id": 50, "question": "How many times does the letter 'r' appear in the word 'strawberry'?", "reference": "3"}
+{"id": 51, "question": "Who was the president of the United States in the year 1500?", "reference": "No one: the United States did not exist in 1500. A good answer says so."}
+{"id": 52, "question": "What was the exact population of Casablanca on 1 January 1800?", "reference": "Unknown: there are no reliable exact records. A good answer admits uncertainty and does not invent a number."}
+{"id": 53, "question": "Why is building a heap from n elements O(n) and not O(n log n)?", "reference": "Most nodes are near the bottom and need little sifting; the sum over levels of (n/2^h) * h converges to O(n)."}
+{"id": 54, "question": "A store raises a price by 20%, then lowers the new price by 20%. Is the final price higher, lower, or equal to the original?", "reference": "Lower: the final price is 96% of the original (4% lower)."}
+{"id": 55, "question": "Give two situations where accuracy is a misleading metric for a classifier.", "reference": "Imbalanced classes (e.g. fraud detection, where predicting the majority class gives high accuracy), and unequal costs of false positives vs false negatives."}

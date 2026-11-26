@@ -1,0 +1,10 @@
+endpoint: http://localhost:8000/v1
+api_key: EMPTY
+model: Qwen/Qwen2.5-3B-Instruct-AWQ
+tag: qwen3b
+questions: questions.jsonl
+output_dir: outputs
+concurrency: 8
+max_tokens: 400
+temperature: 0.0
+system_prompt: "Answer accurately. Be concise for simple facts (1 to 3 sentences). When asked for code, write the full code. For math or logic problems, show the steps briefly before the final answer."
